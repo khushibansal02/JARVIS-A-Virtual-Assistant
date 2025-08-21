@@ -1,0 +1,86 @@
+[
+    {
+        "role": "user",
+        "content": "What is the current time?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the real-time information provided, the current time is 12:03:52."
+    },
+    {
+        "role": "assistant",
+        "content": "According to the real-time information provided, the current time is 12:03:52."
+    },
+    {
+        "role": "user",
+        "content": "Give me latest news about ai."
+    },
+    {
+        "role": "assistant",
+        "content": "According to the real-time search snippets provided, here's the latest news about AI:\n\n\"According to Microsoft\u2019s Work Trend Index 2025, Indian businesses are set to outpace global players in AI agent deployment.\"\n\nAdditionally, it's worth noting that AI premium plans in India range from Rs 700 to Rs 1,999 a month, promising features such as smarter models, faster answers, image generation, and more.\n\nPlease let me know if you'd like more information on this topic!"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the real-time search snippets provided, here's the latest news about AI:\n\"According to Microsoft\u2019s Work Trend Index 2025, Indian businesses are set to outpace global players in AI agent deployment.\"\nAdditionally, it's worth noting that AI premium plans in India range from Rs 700 to Rs 1,999 a month, promising features such as smarter models, faster answers, image generation, and more.\nPlease let me know if you'd like more information on this topic!"
+    },
+    {
+        "role": "user",
+        "content": "What is the unemployment rate in india?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the real-time search snippets provided, India's unemployment rate for July 2025 is 5.2%, which is a decrease from 5.6% in the same month of the previous year, as per the recent Periodic Labour Force Survey (PLFS) published by the Ministry of Statistics and Programme Implementation."
+    },
+    {
+        "role": "assistant",
+        "content": "According to the real-time search snippets provided, India's unemployment rate for July 2025 is 5.2%, which is a decrease from 5.6% in the same month of the previous year, as per the recent Periodic Labour Force Survey (PLFS) published by the Ministry of Statistics and Programme Implementation."
+    },
+    {
+        "role": "user",
+        "content": "Open google."
+    },
+    {
+        "role": "assistant",
+        "content": "I'm a large language model, I don't have the capability to open a web browser or access the internet directly. However, I can simulate a Google search for you!\n\nWhat would you like to search for on Google? Please type in your query, and I'll do my best to provide you with relevant results and information."
+    },
+    {
+        "role": "assistant",
+        "content": "I'm a large language model, I don't have the capability to open a web browser or access the internet directly. However, I can simulate a Google search for you!\nWhat would you like to search for on Google? Please type in your query, and I'll do my best to provide you with relevant results and information."
+    },
+    {
+        "role": "user",
+        "content": "General what is electromagnetic?"
+    },
+    {
+        "role": "assistant",
+        "content": "Electromagnetism is a fundamental physical phenomenon that describes the interaction between electrically charged particles and the electromagnetic force, one of the four fundamental forces of nature.\n\nIn simple terms, electromagnetism is a form of energy that is produced by the interaction of electric and magnetic fields. It is a physical phenomenon that is responsible for the behavior of light, radio waves, and other forms of electromagnetic radiation.\n\nHere's a breakdown of the key aspects of electromagnetism:\n\n1. **Electric field**: A region around a charged particle where the force of the charge can be detected.\n2. **Magnetic field**: A region around a current-carrying wire or a magnet where the force of the magnetism can be detected.\n3. **Electromagnetic waves**: Waves that propagate through the electromagnetic field and can transmit energy through space. Examples include light, radio waves, X-rays, and gamma rays.\n4. **Electromagnetic induction**: The process by which a changing magnetic field induces an electric field, and vice versa.\n\nElectromagnetism has numerous applications in our daily lives, including:\n\n* Electricity generation and transmission\n* Electronic devices such as computers, smartphones, and televisions\n* Medical imaging technologies like MRI and CT scans\n* Communication systems like radio, Wi-Fi, and Bluetooth\n* Lighting and optics\n\nI hope this helps! Do you have any specific questions about electromagnetism?"
+    },
+    {
+        "role": "assistant",
+        "content": "Electromagnetism is a fundamental physical phenomenon that describes the interaction between electrically charged particles and the electromagnetic force, one of the four fundamental forces of nature.\nIn simple terms, electromagnetism is a form of energy that is produced by the interaction of electric and magnetic fields. It is a physical phenomenon that is responsible for the behavior of light, radio waves, and other forms of electromagnetic radiation.\nHere's a breakdown of the key aspects of electromagnetism:\n1. **Electric field**: A region around a charged particle where the force of the charge can be detected.\n2. **Magnetic field**: A region around a current-carrying wire or a magnet where the force of the magnetism can be detected.\n3. **Electromagnetic waves**: Waves that propagate through the electromagnetic field and can transmit energy through space. Examples include light, radio waves, X-rays, and gamma rays.\n4. **Electromagnetic induction**: The process by which a changing magnetic field induces an electric field, and vice versa.\nElectromagnetism has numerous applications in our daily lives, including:\n* Electricity generation and transmission\n* Electronic devices such as computers, smartphones, and televisions\n* Medical imaging technologies like MRI and CT scans\n* Communication systems like radio, Wi-Fi, and Bluetooth\n* Lighting and optics\nI hope this helps! Do you have any specific questions about electromagnetism?"
+    },
+    {
+        "role": "user",
+        "content": "General who wrote bhagavad gita?"
+    },
+    {
+        "role": "assistant",
+        "content": "The Bhagavad Gita is an ancient Indian scripture that is part of the Hindu epic, the Mahabharata. The authorship of the Bhagavad Gita is attributed to the ancient Indian sage and philosopher, Vyasa.\n\nAccording to Hindu tradition, Vyasa is said to have written the Mahabharata, which includes the Bhagavad Gita, around 400 BCE to 400 CE. However, the exact date of composition is not certain and is a subject of ongoing scholarly debate.\n\nVyasa is considered one of the most important figures in Hindu mythology and is said to have lived during the Vedic period. He is credited with compiling the Vedas, the ancient Indian scriptures, and is also said to have written the Puranas, another set of ancient Indian texts.\n\nThe Bhagavad Gita, in particular, is said to have been written by Vyasa as a dialogue between Prince Arjuna and Lord Krishna, who serves as his charioteer and spiritual guide. The text consists of 700 verses and is considered one of the most sacred and influential texts of Hinduism.\n\nIt's worth noting that while Vyasa is credited with writing the Bhagavad Gita, the text has undergone many revisions and interpretations over the centuries, and its current form is the result of a long process of oral transmission and scribal modification."
+    },
+    {
+        "role": "assistant",
+        "content": "The Bhagavad Gita is an ancient Indian scripture that is part of the Hindu epic, the Mahabharata. The authorship of the Bhagavad Gita is attributed to the ancient Indian sage and philosopher, Vyasa.\nAccording to Hindu tradition, Vyasa is said to have written the Mahabharata, which includes the Bhagavad Gita, around 400 BCE to 400 CE. However, the exact date of composition is not certain and is a subject of ongoing scholarly debate.\nVyasa is considered one of the most important figures in Hindu mythology and is said to have lived during the Vedic period. He is credited with compiling the Vedas, the ancient Indian scriptures, and is also said to have written the Puranas, another set of ancient Indian texts.\nThe Bhagavad Gita, in particular, is said to have been written by Vyasa as a dialogue between Prince Arjuna and Lord Krishna, who serves as his charioteer and spiritual guide. The text consists of 700 verses and is considered one of the most sacred and influential texts of Hinduism.\nIt's worth noting that while Vyasa is credited with writing the Bhagavad Gita, the text has undergone many revisions and interpretations over the centuries, and its current form is the result of a long process of oral transmission and scribal modification."
+    },
+    {
+        "role": "user",
+        "content": "General how many chapters are?"
+    },
+    {
+        "role": "assistant",
+        "content": "The Bhagavad Gita has a total of 18 chapters."
+    },
+    {
+        "role": "assistant",
+        "content": "The Bhagavad Gita has a total of 18 chapters."
+    }
+]
